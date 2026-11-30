@@ -1,10 +1,12 @@
-/** Localization: English + Bahasa Indonesia. Content data carries inline {en, id} pairs; UI strings use keys. */
+/** Localization: English, Español & Bahasa Indonesia. Content data carries inline {en, id} pairs; Spanish lookups live in src/data/es. */
 import { UI_STRINGS } from '@/data/strings';
+import { ES_STRINGS } from '@/data/es';
 
-export type Lang = 'en' | 'id';
+export type Lang = 'en' | 'id' | 'es';
 export interface L10n {
   en: string;
   id: string;
+  es?: string;
 }
 
 let current: Lang = 'en';
@@ -20,7 +22,10 @@ export function getLang(): Lang {
 /** Translate an inline localized value. Plain strings pass through. */
 export function tr(v: L10n | string | undefined, vars?: Record<string, string | number>): string {
   if (v === undefined) return '';
-  const s = typeof v === 'string' ? v : v[current] || v.en;
+  let s: string;
+  if (typeof v === 'string') s = v;
+  else if (current === 'es') s = v.es ?? ES_STRINGS[v.en] ?? v.en;
+  else s = v[current] || v.en;
   return vars ? fill(s, vars) : s;
 }
 
@@ -36,6 +41,8 @@ function fill(s: string, vars: Record<string, string | number>): string {
 }
 
 export function detectLang(): Lang {
-  const nav = typeof navigator !== 'undefined' ? navigator.language || '' : '';
-  return nav.toLowerCase().startsWith('id') || nav.toLowerCase().startsWith('in') ? 'id' : 'en';
+  const nav = typeof navigator !== 'undefined' ? (navigator.language || '').toLowerCase() : '';
+  if (nav.startsWith('es')) return 'es';
+  if (nav.startsWith('id') || nav.startsWith('in')) return 'id';
+  return 'en';
 }

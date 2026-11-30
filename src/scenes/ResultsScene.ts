@@ -117,7 +117,7 @@ export class ResultsScene extends BaseScene {
       y += 6;
       const materials = label(this, px + 14, y, t('materials'), FONT.head, COLORS.gold);
       y += materials.height + 8;
-      const txt = mats.slice(0, 8).map(([id, n]) => `${tr(materialDef(id)?.name ?? { en: id, id })} x${n}`).join(', ');
+      const txt = mats.slice(0, 8).map(([id, n]) => `${tr(materialDef(id)?.name ?? { en: id, id, es: id })} x${n}`).join(', ');
       const materialText = this.add.bitmapText(px + 18, y, FONT.small, txt).setMaxWidth(pw - 36).setTint(COLORS.blue);
       y += materialText.height + 8;
     }

@@ -3,7 +3,7 @@ import { BaseScene } from './BaseScene';
 import { COLORS, FONT, fontSize } from '@/ui/theme';
 import { Bar, Button, label, panel, resizePanel } from '@/ui/widgets';
 import { ScrollPanel } from '@/ui/scroll';
-import { t, tr } from '@/core/i18n';
+import { t, tr, type L10n } from '@/core/i18n';
 import { services } from '@/core/services';
 import { biomeForDepth } from '@/data/biomes';
 import { ENEMIES } from '@/data/enemies';
@@ -16,18 +16,18 @@ import { Rng, hashString } from '@/core/rng';
 import { EVENTS, type EventDef } from '@/data/events';
 import { addEmberParticles } from './SplashScene';
 
-const KIND_LABEL: Record<NodeKind, { en: string; id: string }> = {
-  start: { en: 'Entrance', id: 'Pintu Masuk' },
-  combat: { en: 'Battle', id: 'Pertempuran' },
-  elite: { en: 'Elite', id: 'Elit' },
-  treasure: { en: 'Treasure', id: 'Harta' },
-  shop: { en: 'Merchant', id: 'Pedagang' },
-  shrine: { en: 'Elemental Shard', id: 'Kepingan Elemen' },
-  event: { en: 'Encounter', id: 'Pertemuan' },
-  rest: { en: 'Campfire', id: 'Api Unggun' },
-  challenge: { en: 'Trial', id: 'Ujian' },
-  mystery: { en: 'Unknown', id: 'Misteri' },
-  boss: { en: 'Guardian', id: 'Penjaga' },
+const KIND_LABEL: Record<NodeKind, L10n> = {
+  start: { en: 'Entrance', id: 'Pintu Masuk', es: 'Entrada' },
+  combat: { en: 'Battle', id: 'Pertempuran', es: 'Batalla' },
+  elite: { en: 'Elite', id: 'Elit', es: 'Élite' },
+  treasure: { en: 'Treasure', id: 'Harta', es: 'Tesoro' },
+  shop: { en: 'Merchant', id: 'Pedagang', es: 'Mercader' },
+  shrine: { en: 'Elemental Shard', id: 'Kepingan Elemen', es: 'Fragmento Elemental' },
+  event: { en: 'Encounter', id: 'Pertemuan', es: 'Encuentro' },
+  rest: { en: 'Campfire', id: 'Api Unggun', es: 'Hoguera' },
+  challenge: { en: 'Trial', id: 'Ujian', es: 'Prueba' },
+  mystery: { en: 'Unknown', id: 'Misteri', es: 'Misterio' },
+  boss: { en: 'Guardian', id: 'Penjaga', es: 'Guardián' },
 };
 
 const REWARD_TINT: Record<string, number> = {

@@ -3,7 +3,7 @@ import { OverlayScene } from './OverlayScene';
 import { COLORS, FONT } from '@/ui/theme';
 import { Button, label, toast } from '@/ui/widgets';
 import { confirm, showModal } from '@/ui/modal';
-import { setLang, t } from '@/core/i18n';
+import { setLang, t, type Lang } from '@/core/i18n';
 import { services } from '@/core/services';
 import { ScrollPanel } from '@/ui/scroll';
 import { view, vx } from '@/core/viewport';
@@ -92,10 +92,15 @@ export class SettingsScene extends OverlayScene {
     toggle(t('setAutoAttack'), [t('off'), t('on')], s.autoAttack ? 1 : 0, (i) => (s.autoAttack = i === 1));
     toggle(t('setJoystick'), [t('joyFloating'), t('joyFixed')], s.joystick === 'floating' ? 0 : 1, (i) => (s.joystick = i === 0 ? 'floating' : 'fixed'));
     header(t('display'));
-    toggle(t('setLanguage'), ['English', 'Bahasa Indonesia'], s.lang === 'en' ? 0 : 1, (i) => {
-      s.lang = i === 0 ? 'en' : 'id';
+    const langs: Lang[] = ['en', 'es', 'id'];
+    const langLabels = ['English', 'Español', 'Bahasa Indonesia'];
+    toggle(t('setLanguage'), langLabels, Math.max(0, langs.indexOf(s.lang)), (i) => {
+      s.lang = langs[i];
       setLang(s.lang);
-      toast(this, t('langApplied'), COLORS.gold);
+      persist();
+      services.save!.flush();
+      if (this.from === 'Menu') this.scene.get('Menu').scene.restart();
+      this.scene.restart({ from: this.from });
     });
     toggle(t('setQuality'), [t('qualityHigh'), t('qualityLow')], view.res > 1 ? 0 : 1, (i) => {
       s.quality = i === 0 ? 'high' : 'low';

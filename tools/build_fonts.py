@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT.parent / "public" / "assets" / "fonts"
-CHARS = [chr(c) for c in range(32, 127)] + list("…•·×°—’“”éèàáíóúñçüöä↑↓←→")
+CHARS = [chr(c) for c in range(32, 127)] + list("…•·×°ºª–—’“”éèàáíóúñçüöäÁÉÍÓÚÜÑ¡¿↑↓←→")
 
 FONTS = [
     # key, ttf, size at 1x, logical size on hi-res, outline, weight (variable fonts), ttf at 1x (if different)

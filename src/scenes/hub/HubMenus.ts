@@ -440,7 +440,7 @@ export class DescendScene extends OverlayScene {
       const alts = ALT_BIOMES.filter((a) => a.depth === b.depth && s.flags[`region_${a.id}`]);
       const names = [b, ...alts].map((x) => (reached || s.flags[`region_${x.id}`] ? tr(x.name) : '???')).join('  /  ');
       const region = para(this, inner.x + 36, y + 5, names, inner.w - 44, FONT.body, reached ? COLORS.text : COLORS.textDim);
-      const bossName = b.boss === 'twin_lamias' ? tr({ en: 'The Twin Sisters', id: 'Saudari Kembar' }) : tr(BOSSES[BIOME_BOSS[b.boss] ?? b.boss]?.name ?? { en: '?', id: '?' });
+      const bossName = b.boss === 'twin_lamias' ? tr({ en: 'The Twin Sisters', id: 'Saudari Kembar', es: 'Las Hermanas Gemelas' }) : tr(BOSSES[BIOME_BOSS[b.boss] ?? b.boss]?.name ?? { en: '?', id: '?', es: '?' });
       const guardian = para(this, inner.x + 36, region.y + region.height + 2, `${t('guardian')}: ${reached ? bossName : '???'}`, inner.w - 44, FONT.small, beaten ? COLORS.green : COLORS.textDim);
       const rowH = guardian.y + guardian.height + 8 - y;
       resizePanel(bg, inner.w, rowH);

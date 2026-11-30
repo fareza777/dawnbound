@@ -1,7 +1,7 @@
 import Phaser from 'phaser';
 import { BaseScene } from '../BaseScene';
 import { COLORS, FONT } from '@/ui/theme';
-import { t, tr } from '@/core/i18n';
+import { t, tr, type L10n } from '@/core/i18n';
 import { services } from '@/core/services';
 import { bus } from '@/core/events';
 import { VillageMap, VW, VH } from '@/gfx/VillageMap';
@@ -163,7 +163,7 @@ export class HubScene extends BaseScene {
       id: 'rift', x, y: y + 20, r: 30, label: t('enterRift'),
       use: () => {
         if (!this.save.flags.rift_open) {
-          this.say('dorran', { en: 'Not yet, keeper. Train with me first — the Rift eats the untrained.', id: 'Belum, penjaga. Berlatih denganku dulu — Celah memakan yang tak terlatih.' });
+          this.say('dorran', { en: 'Not yet, keeper. Train with me first — the Rift eats the untrained.', id: 'Belum, penjaga. Berlatih denganku dulu — Celah memakan yang tak terlatih.', es: 'Aún no, guardián. Entrena conmigo primero: la Grieta devora a los inexpertos.' });
           return;
         }
         this.openMenu('Descend');
@@ -360,7 +360,7 @@ export class HubScene extends BaseScene {
     this.scene.launch(key, { from: 'Hub', ...data });
   }
 
-  private say(npcId: string, text: { en: string; id: string }): void {
+  private say(npcId: string, text: L10n): void {
     openDialogue(this, { lines: [{ who: npcId, text }] });
   }
 

@@ -5,7 +5,7 @@
   <pages>
     <page id="0" file="bodyplain@2x.png"/>
   </pages>
-  <chars count="120">
+  <chars count="132">
     <char id="32" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
     <char id="33" x="0" y="0" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
     <char id="34" x="14" y="0" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
@@ -106,25 +106,37 @@
     <char id="183" x="322" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
     <char id="215" x="336" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
     <char id="176" x="350" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="8212" x="364" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="8217" x="378" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="8220" x="392" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="8221" x="406" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="233" x="420" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="232" x="434" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="224" x="448" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="225" x="462" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="237" x="476" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="243" x="490" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="250" x="504" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="241" x="518" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="231" x="532" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="252" x="546" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="246" x="560" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="228" x="574" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
-    <char id="8593" x="588" y="34" width="20" height="33" xoffset="0" yoffset="0" xadvance="20" page="0" chnl="15"/>
-    <char id="8595" x="609" y="34" width="20" height="33" xoffset="0" yoffset="0" xadvance="20" page="0" chnl="15"/>
-    <char id="8592" x="630" y="34" width="20" height="33" xoffset="0" yoffset="0" xadvance="20" page="0" chnl="15"/>
-    <char id="8594" x="651" y="34" width="20" height="33" xoffset="0" yoffset="0" xadvance="20" page="0" chnl="15"/>
+    <char id="186" x="364" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="170" x="378" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="8211" x="392" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="8212" x="406" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="8217" x="420" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="8220" x="434" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="8221" x="448" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="233" x="462" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="232" x="476" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="224" x="490" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="225" x="504" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="237" x="518" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="243" x="532" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="250" x="546" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="241" x="560" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="231" x="574" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="252" x="588" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="246" x="602" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="228" x="616" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="193" x="630" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="201" x="644" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="205" x="658" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="211" x="672" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="218" x="686" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="220" x="700" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="209" x="714" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="161" x="728" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="191" x="742" y="34" width="13" height="33" xoffset="0" yoffset="0" xadvance="13" page="0" chnl="15"/>
+    <char id="8593" x="756" y="34" width="20" height="33" xoffset="0" yoffset="0" xadvance="20" page="0" chnl="15"/>
+    <char id="8595" x="777" y="34" width="20" height="33" xoffset="0" yoffset="0" xadvance="20" page="0" chnl="15"/>
+    <char id="8592" x="798" y="34" width="20" height="33" xoffset="0" yoffset="0" xadvance="20" page="0" chnl="15"/>
+    <char id="8594" x="819" y="34" width="20" height="33" xoffset="0" yoffset="0" xadvance="20" page="0" chnl="15"/>
   </chars>
 </font>
